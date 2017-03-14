@@ -12,7 +12,7 @@ git status | grep modified: | sed 's/modified://'
 ## get all modified file names so that you could use “git add” to stage the change for committing.
 git status | grep modified: | sed 's/modified://' | xargs git add
 
-#discard all uncommitted changes and all changes on the stage (index), this will not delete un-tracked files:
+##discard all uncommitted changes and all changes on the stage (index), this will not delete un-tracked files:
 git reset --hard  
 
 ## move the object store to the previous commit
